@@ -13,4 +13,7 @@ function  matchWinner (teamAGoals, teamBGoals) {
         return"Draw";
     }
 }
- console.log(matchWinner("3", 2));
+//  console.log(matchWinner("3", 2));
+//   console.log(matchWinner(1, 2));
+//   console.log(matchWinner(2, 2));
+  console.log(matchWinner(3, 2));
