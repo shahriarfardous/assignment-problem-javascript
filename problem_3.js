@@ -13,5 +13,6 @@ function calculateAiCost(tokensUsed) {
     
 }
 
-console.log (calculateAiCost(500));
+console.log (calculateAiCost(680));
+console.log (calculateAiCost(700));
 
